@@ -1,0 +1,64 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//ES"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Encuesta de Satisfacción - VIRTUAL TECHNOLOGIES</title>
+</head>
+<body>
+  <h2>Encuesta de Satisfacción del Cliente</h2>
+  <p>Gracias por su compra en <strong>VIRTUAL TECHNOLOGIES</strong>. Su opinión nos ayuda a mejorar nuestros productos y servicios tecnológicos.</p>
+
+  <form action="https://www.iestpluisnegreiros.edu.pe/" method="get">
+    <p>
+      <label for="nombre">Nombre:</label><br/>
+      <input type="text" name="nombre" id="nombre" required><br/><br/>
+
+      <label for="apellido">Apellido:</label><br/>
+      <input type="text" name="apellido" id="apellido" required><br/><br/>
+
+      <label for="email">Email:</label><br/>
+      <input type="email" name="email" id="email" required><br/><br/>
+
+      <label>Sexo:</label><br/>
+      <input type="radio" name="sexo" id="varon" value="Varón">
+      <label for="varon">Varón</label>
+      <input type="radio" name="sexo" id="mujer" value="Mujer">
+      <label for="mujer">Mujer</label><br/><br/>
+
+      <label for="producto">Producto adquirido:</label><br/>
+      <input type="text" name="producto" id="producto" placeholder="Ej. Laptop Lenovo, Audífonos JBL" required><br/><br/>
+
+      <label for="satisfaccion">¿Qué tan satisfecho(a) está con su compra?</label><br/>
+      <select name="satisfaccion" id="satisfaccion">
+        <option value="Muy satisfecho">Muy satisfecho</option>
+        <option value="Satisfecho">Satisfecho</option>
+        <option value="Neutral">Neutral</option>
+        <option value="Insatisfecho">Insatisfecho</option>
+        <option value="Muy insatisfecho">Muy insatisfecho</option>
+      </select><br/><br/>
+
+      <label>¿Qué aspectos le gustaron más?</label><br/>
+      <input type="checkbox" name="aspectos" value="Calidad del producto"> Calidad del producto<br/>
+      <input type="checkbox" name="aspectos" value="Precio"> Precio<br/>
+      <input type="checkbox" name="aspectos" value="Atención al cliente"> Atención al cliente<br/>
+      <input type="checkbox" name="aspectos" value="Entrega rápida"> Entrega rápida<br/>
+      <input type="checkbox" name="aspectos" value="Garantía"> Garantía<br/><br/>
+
+      <label for="comentarios">Comentarios o sugerencias:</label><br/>
+      <textarea name="comentarios" id="comentarios" rows="4" cols="50" placeholder="Escriba aquí su opinión..."></textarea><br/><br/>
+
+      <input type="submit" value="Enviar">
+      <input type="reset" value="Limpiar">
+</center>
+
+	<!-- Botón volver -->
+	<p align="center" style="margin-top: 40px;">
+		<a href="index.html">
+			<img src="images/volver.png" style="width: 100px; height: auto;">
+		</a>
+
+    </p>
+  </form>
+</body>
+</html>

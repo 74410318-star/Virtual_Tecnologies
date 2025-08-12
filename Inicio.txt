@@ -1,0 +1,29 @@
+c<!DOCTYPE html>
+<html>
+<head>
+
+	<title>Ceviche</title>
+</head>
+
+<body bgcolor="#5dcee8 " marginwidth =20%>
+	<p align="center"><font face ="Impact" size="6" color = "#245011">
+		Ceviche🐟
+
+	</font>
+</p>
+<center><img src="images/ceviche.jpg"></center>
+<p align="justify"><font face="Book Antiqua" size="5">
+El ceviche es un plato típico peruano. 
+Se prepara con pescado o mariscos crudos que se cocinan con jugo de limón o lima, y se mezclan con cebolla, ají, sal y 
+a veces cilantro. Su sabor es fresco y ácido. En cuanto a su historia, se cree que el ceviche nació en el antiguo Perú,
+ donde culturas preincaicas ya marinaban pescado con frutas ácidas. Con la llegada de los españoles, se incorporaron 
+ ingredientes como el limón y la cebolla, que hoy son básicos en la receta.
+
+
+</font></p>
+<p align="center">
+
+	<a href="index.html"><img src="images/volver.png" width="80px" height="auto">
+</p>
+</body>
+</html>
